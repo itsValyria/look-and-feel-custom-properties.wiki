@@ -1,4 +1,4 @@
-# Welkom op de wiki van mijn custom properties deeltaak.
+Welkom op de wiki van mijn custom properties deeltaak.
 
 Hieronder kun je jezelf verder navigeren! ⬇️ 
 
